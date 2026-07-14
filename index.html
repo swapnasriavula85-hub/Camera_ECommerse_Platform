@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineMax Pro X-90 | APERTURE Camera Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. STANDARD HEADER -->
+    <header class="site-header">
+        <div class="container header-wrap">
+            <div class="logo">
+                <a href="#">📷 APERTURE</a>
+            </div>
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#">Cameras</a></li>
+                    <li><a href="#">Lenses</a></li>
+                    <li><a href="#">Accessories</a></li>
+                    <li><a href="#">Support</a></li>
+                </ul>
+            </nav>
+            <div class="header-actions">
+                <input type="text" placeholder="Search gear..." class="search-bar">
+                <a href="#" class="cart-btn">🛒 <span class="cart-count">(2)</span></a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- 2. MAIN PRODUCT INTERACTIVE AREA -->
+        <section class="product-essential">
+            <!-- Left Grid Column: Visual Assets with Inline Data Placeholders -->
+            <div class="product-gallery">
+                <div class="main-image-container">
+                    <img id="mainViewer" src="data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='800' height='600' viewBox='0 0 800 600'><rect width='100%' height='100%' fill='%231a1a1a'/><text x='50%' y='50%' font-family='sans-serif' font-size='24' fill='%23ffffff' text-anchor='middle'>📷 CineMax Pro X-90 (Main View)</text></svg>" alt="CineMax Pro X-90 Main View Camera Chassis">
+                </div>
+                <!-- Product image with 4 additional thumbnails -->
+                <div class="thumbnail-row">
+                    <img class="thumb active" src="data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='200' viewBox='0 0 200 200'><rect width='100%' height='100%' fill='%231a1a1a'/><text x='50%' y='55%' font-family='sans-serif' font-size='14' fill='%23ffffff' text-anchor='middle'>Front View</text></svg>" alt="Camera View 1 - Body" onclick="switchImage(this)">
+                    <img class="thumb" src="data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='200' viewBox='0 0 200 200'><rect width='100%' height='100%' fill='%232a2a2a'/><text x='50%' y='55%' font-family='sans-serif' font-size='14' fill='%23ffffff' text-anchor='middle'>Lens Front</text></svg>" alt="Camera View 2 - Lens Front" onclick="switchImage(this)">
+                    <img class="thumb" src="data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='200' viewBox='0 0 200 200'><rect width='100%' height='100%' fill='%23333333'/><text x='50%' y='55%' font-family='sans-serif' font-size='14' fill='%23ffffff' text-anchor='middle'>Sensor Close</text></svg>" alt="Camera View 3 - Internal Sensor" onclick="switchImage(this)">
+                    <img class="thumb" src="data:image/svg+xml;utf8,<svg xmlns='http://w3.org' width='200' height='200' viewBox='0 0 200 200'><rect width='100%' height='100%' fill='%23444444'/><text x='50%' y='55%' font-family='sans-serif' font-size='14' fill='%23ffffff' text-anchor='middle'>Port Layout</text></svg>" alt="Camera View 4 - Dials" onclick="switchImage(this)">
+                </div>
+            </div>
+
+            <!-- Right Grid Column: Product Information -->
+            <div class="product-info">
+                <span class="brand-tag">CineMax Pro</span>
+                <h1>X-90 Full-Frame Mirrorless</h1>
+                
+                <!-- Rating System -->
+                <div class="rating-block">
+                    <span class="stars">★★★★★</span>
+                    <span class="rating-text">(4.9 / 5 out of 142 reviews)</span>
+                </div>
+
+                <!-- Price and Stock Labels -->
+                <div class="price-block">
+                    <span class="price">$2,499.00</span>
+                    <span class="stock-status">● In Stock</span>
+                </div>
+
+                <!-- Audited Product Description (Exactly 60 Words) -->
+                <div class="product-description">
+                    <p>Capture stunning, professional-grade imagery with the CineMax Pro X-90 Full-Frame Mirrorless camera. Designed for creators who demand perfection, it features an advanced high-resolution sensor, lightning-fast autofocus tracking, and exceptional low-light capabilities. Whether shooting cinematic 4K video or high-speed action photography, this lightweight powerhouse delivers unmatched clarity, vivid color accuracy, and seamless performance in any dynamic environment.</p>
+                </div>
+
+                <div class="action-buttons">
+                    <button class="btn btn-primary">🛒 ADD TO CART</button>
+                    <button class="btn btn-secondary">♡ Save to Wishlist</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. SECTION FOR EXTRA INFORMATION (SHIPPING/WARRANTY) -->
+        <section class="extra-info-tabs">
+        
+  <!-- First Block: Warranty Section -->
+  <div class="info-block" >
+    <span class="section-heading" style="font-weight: 900; color: #000000; font-size: 1.1rem; display: block; margin-bottom: 10px;">Warranty</span>
+    <ol class="info-list">
+      <li>Includes a 3-Year Limited Manufacturer Warranty covering all digital sensor components.</li>
+      <li>Complimentary accidental damage protection for the first 90 days following registration.</li>
+      <li>Dedicated 24/7 priority hotline access for professional gear calibration and support.</li>
+    </ol>
+  </div>
+
+  <!-- Second Block: Shipping Section Directly Underneath -->
+  <div class="info-block">
+    <span class="section-heading" style="font-weight: 900; color: #000000; font-size: 1.1rem; display: block; margin-bottom: 10px;">Shipping & Returns</span>
+    <ol class="info-list">
+      <li>Free expedited shipping on orders over $50.</li>
+      <li>Hassle-free returns within 30 days of purchase.</li>
+      <li>Secure eco-friendly protective packaging to prevent transit damage.</li>
+    </ol>
+  </div>
+
+</div>
+        </section>
+
+        <!-- 4. PRODUCT REVIEWS SECTION -->
+        <section class="product-reviews">
+            <div class="reviews-header">
+                <h2>Customer Reviews </h2>
+                <button class="btn btn-outline">Write A Review</button>
+            </div>
+
+            <div class="review-card">
+                <div class="review-meta">
+                    <span class="stars">★★★★★</span>
+                    <strong>Sarah M.</strong> <span class="verified-tag">✓ Verified Buyer</span>
+                </div>
+                <h3>"Incredible Low Light Performance"</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Proin scelerisque finibus lectus, ac volutpat ipsum feugiat id. Ultimate companion for night-time landscape sessions.</p>
+            </div>
+
+            <div class="review-card">
+                <div class="review-meta">
+                    <span class="stars">★★★★☆</span>
+                    <strong>David K.</strong> <span class="verified-tag">✓ Verified Buyer</span>
+                </div>
+                <h3>"Solid body, but heavy battery"</h3>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Cras eu ante id urna sodales ultrices. Dynamic range is perfect, just grab an extra cell if shooting full day.</p>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+  <div class="footer-links">
+    <a href="#">Privacy Policy</a> | 
+    <a href="#">Terms of Service</a> | 
+    <a href="#">Contact Us</a>
+  </div>
+  <div class="footer-socials">
+    <a href="#">Facebook</a> | 
+    <a href="#">Instagram</a> | 
+    <a href="#">Twitter</a>
+  </div>
+  
+<!-- 5. SUBSCRIBE TO NEWSLETTER SECTION -->
+<section class="newsletter-widget">
+    <div class="container newsletter-wrap">
+        
+        <div class="newsletter-text">
+            <h2>JOIN THE PRO CIRCLE</h2>
+            <p>Get the latest camera firmware updates, lens roadmap</p>
+        </div>
+
+        <form class="newsletter-form" onsubmit="event.preventDefault()">
+            <input type="email" placeholder="Enter your professional email">
+            <button type="submit" class="btn btn-dark">SUBSCRIBE NOW</button>
+        </form>
+
+    </div>
+</section>
+
+    <!-- 6. FOOTER WITH LINKS, SOCIAL MEDIA -->
+     <section class="newsletter-widget newsletter-section">
+        <div class="container newsletter-wrap">
+            <div class="newsletter-text">
+                <h3>Subscribe to our Newsletter</h3>
+                <p>Stay updated on the latest gear releases and exclusive offers.</p>
+            </div>
+            <form class="newsletter-form" onsubmit="event.preventDefault();">
+                <input type="email" placeholder="Enter your email address" required />
+                <button type="submit" class="btn btn-dark">Subscribe</button>
+            </form>
+        </div>
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">About Aperture</a></li>
+                    <li><a href="#">Financing Options</a></li>
+                    <li><a href="#">Trade-In Program</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Support</h3>
+                <ul>
+                    <li><a href="#">Contact Help-Desk</a></li>
+                    <li><a href="#">Track Delivery</a></li>
+                    <li><a href="#">Repair Services</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Gear Categories</h3>
+                <ul>
+                    <li><a href="#">Mirrorless Bodies</a></li>
+                    <li><a href="#">Cinema Lenses</a></li>
+                    <li><a href="#">Studio Lighting</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Connect With Us</h3>
+                <ul class="social-links">
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">YouTube</a></li>
+                    <li><a href="#">Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom container">
+
+
+</div>!-- <script>
+    function opentab(tabname, event) {
+        // Remove 'active' class from all tab links
+        const tablinks = document.getElementsByClassName("tab-links");
+        for (let tablink of tablinks) {
+            tablink.classList.remove("active");
+        }
+
+        // Remove 'active' class from all tab contents
+        const tabcontents = document.getElementsByClassName("tab-content");
+        for (let tabcontent of tabcontents) {
+            tabcontent.classList.remove("active");
+        }
+
+        // Add 'active' class to the clicked tab link and its content
+        event.currentTarget.classList.add("active");
+        document.getElementById(tabname).classList.add("active");
+    }
+</script> 
